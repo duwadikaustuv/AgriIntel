@@ -1,0 +1,115 @@
+# .NET Core / .NET 10 Build Artifacts
+**/bin/
+**/obj/
+*.user
+*.suo
+*.cache
+*.tmp
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Visual Studio Specific Files
+.vs/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.~lock*
+*.publishsettings
+*.pubxml.user
+
+# User Secrets & Configuration
+appsettings.Development.json
+appsettings*.Development.json
+secrets.json
+.env
+*.pfx
+*.p12
+*.key
+
+# NuGet / Package Management
+packages/
+*.nupkg
+*.snupkg
+**/packages/
+!**/packages/repositories.config
+
+# Docker / Containers
+*.dockerignore
+!**/.dockerignore
+docker-compose.override.yml
+
+# Logs & Static Files
+logs/
+wwwroot/
+*.log
+*.csv
+*.xlsx
+
+# Test Results
+TestResults/
+*.coverage
+*.coveragexml
+*.trx
+*.TestResults.xml
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+
+# IDE Generated
+*.ncrunch*
+*.userprefs
+*.dbmdl
+*.pdb
+*.mdb
+mono_crash.*
+_ReSharper.*/
+[Rr]eSharper*/
+[Tt]est[Rr]esults/
+*.GhostDoc.xml
+
+# Hangfire / PostgreSQL storage
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# AWS SDK / MinIO
+*.aws
+*.minio
+
+# Application specific
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+
+# Backup files
+*.backup
+*.old
+*.orig
+
+# Certificate files
+*.cert
+*.crt
+*.cer
+*.pem
+
+# Health check
+healthchecksdb
+
+# StyleCop / Code Analysis
+*.StyleCop.xml
+*.CodeAnalysis.xml

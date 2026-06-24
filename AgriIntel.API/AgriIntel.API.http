@@ -1,0 +1,6 @@
+@AgriIntel.API_HostAddress = http://localhost:5078
+
+GET {{AgriIntel.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
