@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="../AgriIntel.Application/AgriIntel.Application.csproj" />
+  <Project Path="../AgriIntel.Domain/AgriIntel.Domain.csproj" />
+  <Project Path="../AgriIntel.Infrastructure/AgriIntel.Infrastructure.csproj" />
   <Project Path="AgriIntel.API.csproj" />
 </Solution>
